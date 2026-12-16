@@ -2,4 +2,4 @@ apiVersion: v1
 name: mongodb
 version: "0.1.0"
 # renovate: datasource=docker depName=mongo
-appVersion: "8.3.17@sha256:0f64db83d5926400d1cbcbaf35fbf2b0dfa6a4eaa71e04a26481a38cd803b27b"
+appVersion: "8.3.17@sha256:a387ca714af4a646dc05ae2006998315875726f93be45fe83be5f7076b636afa"
