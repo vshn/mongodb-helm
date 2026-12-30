@@ -15,7 +15,7 @@ mongodb:
     registryOverride:
     image: percona/mongodb_exporter
     # renovate: datasource=docker depName=percona/mongodb_exporter
-    tag: 0.54.0@sha256:934e9db87e85e0fa63654e73c3504845993a254e898783ca905e65a68848b5a4
+    tag: 0.56.0@sha256:2c74ea4e64550c152146f5c8abee2abe911ad4321b65a921e423c6716371675a
 env:
   MONGODB_LIMITS_CPU: 1
   MONGODB_LIMITS_MEMORY: 1Gi
